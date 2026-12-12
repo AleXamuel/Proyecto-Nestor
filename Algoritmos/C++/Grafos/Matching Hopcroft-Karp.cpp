@@ -1,4 +1,3 @@
-
 vector< int > G[MAX];
 int n, m, match[MAX], dist[MAX];
 bool bfs() {
