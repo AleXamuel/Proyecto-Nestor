@@ -35,7 +35,7 @@ long long chinese_remainder_theorem(vector<Congruence> const& congruences) {
 }
 
 //EJEMPLO DE USO
-//Dados dos dias, uno en la tierra y otro en marte, busque cuando coinciden, es decir mod 356 y mod 687
+//Dados dos dias, uno en la tierra y otro en marte, busque cuando coinciden, es decir mod 365 y mod 687
 //hacemos el sistema de ecuaciones de conggruencias, en este caso es 2, si no tocaria con un for,
 //y en cada congruence ponemos el numero y el mod
 int main() {
